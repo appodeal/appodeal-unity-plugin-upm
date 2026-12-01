@@ -40,7 +40,7 @@ jobs:
         with:
           args: -color
       - name: Check .meta files
-        uses: DeNA/unity-meta-check@v4.0.0
+        uses: DeNA/unity-meta-check@v4.0.1
         with:
           target_type: upm-package
       - name: Check C# formatting
@@ -158,7 +158,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/dependency-review-action@v5.0.0
+      - uses: actions/dependency-review-action@v5.0.1
 
   # Required on main and release/*: a dependency change is merged only after
   # its pods are published with the minTargetSdk from the XML
