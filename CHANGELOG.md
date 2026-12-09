@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.3.1-beta.7](https://github.com/appodeal/appodeal-unity-plugin-upm/compare/v4.3.1-beta.6...v4.3.1-beta.7) (2026-12-09)
+
+### Features
+
+* **android:** update BidMachine Plus adapter to 0.4.0-beta.1.0 and AppLovin MAX adapter to 13.7.0.1 ([55f1436](https://github.com/appodeal/appodeal-unity-plugin-upm/commit/55f1436380bfa87bb43d0db4327f588706325ce5))
+
 ## [4.3.1-beta.6](https://github.com/appodeal/appodeal-unity-plugin-upm/compare/v4.3.1-beta.5...v4.3.1-beta.6) (2026-11-12)
 
 ### Bug Fixes
